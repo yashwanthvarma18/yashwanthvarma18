@@ -20,15 +20,15 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-* 💻 Software engineering & full-stack development
-* 🤖 Interested in **Generative AI, Machine Learning & RAG**
-* 🛠️ Building products, automations, and developer tools
+*  Software engineering & full-stack development
+*  Interested in **Generative AI and Machine Learning **
+*  Building products, automations, and developer tools
 
 ---
 
-## ⚡ Tech Stack
+## Tech Stack
 
 ### Languages
 
