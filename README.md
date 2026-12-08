@@ -23,7 +23,7 @@
 ## About Me
 
 *  Software engineering & full-stack development
-*  Interested in **Generative AI and Machine Learning **
+*  Interested in **Generative AI and Machine Learning**
 *  Building products, automations, and developer tools
 
 ---
