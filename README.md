@@ -24,9 +24,7 @@
 
 * 💻 Software engineering & full-stack development
 * 🤖 Interested in **Generative AI, Machine Learning & RAG**
-* 🧠 Competitive programming enthusiast
 * 🛠️ Building products, automations, and developer tools
-* 🌱 Always learning and shipping something new
 
 ---
 
