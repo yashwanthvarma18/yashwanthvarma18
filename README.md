@@ -27,6 +27,7 @@
 * 🛠️ Building products, automations, and developer tools
 
 ---
+[![An image of @yashwanthvarma18's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/yashwanthvarma18)](https://holopin.io/@yashwanthvarma18)
 
 ## ⚡ Tech Stack
 
